@@ -1,0 +1,8 @@
+{
+  "expo": {
+    "name": "GPA Calculator",
+    "slug": "gpa-calculator",
+    "version": "1.0.0",
+    "userInterfaceStyle": "light"
+  }
+}
