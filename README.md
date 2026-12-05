@@ -1,5 +1,7 @@
 # GPA Calculator
 
+<!-- . -->
+
 A React Native app built with Expo for C346 CA1. Students can track module grades and credits, calculate their overall GPA, and preview how a grade change would affect it.
 
 [Open the demo video folder on SharePoint](https://myrp-my.sharepoint.com/:f:/g/personal/25028784_myrp_edu_sg/IgCT5YUaFiljQoEPCrgFjViFAWsN-FDz5rvxl0bUd881xcs?tdid=25c93597-84f0-4902-bbd8-d4b49ff4add2)
